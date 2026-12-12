@@ -25,7 +25,7 @@ The site is a static export (`output: "export"`), so `npm run build` writes plai
 | Variable | Purpose |
 | --- | --- |
 | `NEXT_PUBLIC_GA_ID` | GA4 measurement ID (`G-…`). Analytics is off when empty. |
-| `NEXT_PUBLIC_SITE_URL` | Canonical URL for metadata, sitemap and OG tags (default `https://astrale.in`). |
+| `NEXT_PUBLIC_SITE_URL` | Canonical URL for metadata, sitemap and OG tags (default `https://www.astraleinfo.com`). |
 | `NEXT_PUBLIC_SHEET_URL` | Google Apps Script web app the contact form posts to. |
 
 ## Analytics events

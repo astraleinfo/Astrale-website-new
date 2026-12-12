@@ -1,6 +1,6 @@
 export const site = {
   name: "Astrale",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://astrale.in",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.astraleinfo.com",
   title: "Astrale – Web Development, Mobile Apps & IT Solutions in Chennai",
   description:
     "Astrale is a web and IT studio in Chennai. We design, build and support fast websites, mobile apps, e-commerce stores, IT infrastructure and AI automation.",
@@ -17,7 +17,7 @@ export const site = {
   ],
   phone: "+917305961254",
   phoneDisplay: "+91 73059 61254",
-  email: "astraleinfo@gmail.com",
+  email: "info@astraleinfo.com",
   city: "Chennai",
   region: "Tamil Nadu",
   country: "IN",

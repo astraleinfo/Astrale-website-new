@@ -12,5 +12,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
       images: [`${site.url}/images/hero-space.webp`],
     },
+    ...["about", "contact", "privacy", "terms"].map((path) => ({
+      url: `${site.url}/${path}`,
+      lastModified: new Date(),
+      changeFrequency: "yearly" as const,
+      priority: 0.5,
+    })),
   ];
 }

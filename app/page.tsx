@@ -447,7 +447,8 @@ export default function Home() {
             </nav>
             <nav className="fcol" aria-label="Company">
               <h4>Company</h4>
-              <a href="#about">About Astrale</a><a href="#process">Our Process</a><a href="#contact">Contact</a>
+              <a href="/about">About Astrale</a><a href="#process">Our Process</a><a href="/contact">Contact</a>
+              <a href="/privacy">Privacy Policy</a><a href="/terms">Terms &amp; Conditions</a>
             </nav>
             <div className="fcol fcontact">
               <h4>Get in touch</h4>
